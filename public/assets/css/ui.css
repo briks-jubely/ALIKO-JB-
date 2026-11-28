@@ -10,8 +10,8 @@
 
 /* -------- LAYOUTS -------- */
 @import "./layouts/layout.css";
+@import "./layouts/gri.css";
 @import "./layouts/grid.css";
-@import "./layouts/grids.css";
 @import "./layouts/sections.css";
 @import "./layouts/hero.css";
 @import "./layouts/course.css";
